@@ -1,0 +1,21 @@
+pipeline {
+    agent any
+
+stages {
+stage('Build') {
+steps {
+echo 'Build started'
+}
+}
+stage('Test') {
+steps {
+sh './app.sh'
+}
+}
+stage('Deploy') {
+steps {
+echo 'Deploy completed'
+}
+}
+}
+}
